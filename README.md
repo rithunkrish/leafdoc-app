@@ -1,21 +1,21 @@
-<<<<<<< HEAD
-# leafdoc_app
+# LeafDoc 🌿
 
-A new Flutter project.
+LeafDoc is a Flutter-based mobile application designed to identify plant leaf diseases using machine learning.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Leaf disease detection from images
+- On-device machine learning inference
+- Offline detection capability
+- Simple and user-friendly interface
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- TensorFlow Lite
+- Machine Learning
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-=======
-# leafdoc-app
->>>>>>> 0bae8e9b74dcb2d5c5b9cb3602d20d62c2f906a9
+## Status
+
+Currently under development.
