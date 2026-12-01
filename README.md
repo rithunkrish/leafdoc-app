@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # leafdoc_app
 
 A new Flutter project.
@@ -15,3 +16,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# leafdoc-app
+>>>>>>> 0bae8e9b74dcb2d5c5b9cb3602d20d62c2f906a9
